@@ -1,0 +1,18 @@
+virtuapay/
+├── .gitignore
+├── package.json
+├── package-lock.json (auto-generated)
+├── server.js
+├── database.js
+├── render.yaml
+├── Procfile
+├── README.md
+├── .env.example
+├── public/
+│   ├── index.html
+│   ├── dashboard.html
+│   ├── admin.html
+│   ├── style.css
+│   └── script.js
+└── data/ (auto-created)
+    └── virtuapay.db
